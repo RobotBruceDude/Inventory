@@ -1,0 +1,12 @@
+body{background-color: MediumBlue;}
+
+h1 {
+	color: red;
+	text-align: left;
+}
+
+#body {
+	color: white;
+	font-family: sans;
+	font-size: 30px;
+}
